@@ -6,7 +6,7 @@ echo "Masukkan id location (contoh: 1): "
 read locid
 echo "Masukkan nama node (contoh: Nodes): "
 read node_name
-echo "Masukkan deskripsi (contoh: Panel by Sano Official): "
+echo "Masukkan deskripsi (contoh: Panel  Sanzy Official): "
 read description
 echo "Masukkan domain node (contoh: nodepanel.example.com): "
 read domain
