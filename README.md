@@ -1,7 +1,5 @@
 # 🦅 Pterodactyl All-in-One Script
 
-![Version](https://img.shields.io/badge/version-stable-blue) ![Maintenance](https://img.shields.io/badge/maintained-yes-green) ![Lang](https://img.shields.io/badge/language-bash-orange)
-
 Selamat datang di **Pterodactyl All-in-One Script**. Tools otomatisasi terbaik untuk instalasi, manajemen tema, dan utilitas server Pterodactyl Anda. Dirancang untuk efisiensi, kecepatan, dan kemudahan penggunaan.
 
 ---
@@ -12,9 +10,9 @@ Untuk menghindari error dan memastikan Anda mendapatkan versi terbaru yang palin
 
 Anda tidak perlu pusing mengedit kode manual. Jika ada kendala atau bug, biarkan kami yang memperbaikinya untuk Anda. Cukup jalankan, dan nikmati hasilnya!
 
-
-```bash
-bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)```
+​```bash
+bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)
+​```
 
 ## ✨ Fitur Utama
 
