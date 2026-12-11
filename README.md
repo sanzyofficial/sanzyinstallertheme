@@ -12,7 +12,9 @@ Untuk menghindari error dan memastikan Anda mendapatkan versi terbaru yang palin
 
 Anda tidak perlu pusing mengedit kode manual. Jika ada kendala atau bug, biarkan kami yang memperbaikinya untuk Anda. Cukup jalankan, dan nikmati hasilnya!
 
-`bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)`
+
+```bash
+bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)
 
 ## ✨ Fitur Utama
 
