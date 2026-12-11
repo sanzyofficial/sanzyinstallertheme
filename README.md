@@ -1,6 +1,8 @@
 # 🦅 Pterodactyl All-in-One Script
 
-Selamat datang di **Pterodactyl All-in-One Script**. Tools otomatisasi terbaik untuk instalasi, manajemen tema, dan utilitas server Pterodactyl Anda. Dirancang untuk efisiensi, kecepatan, dan kemudahan penggunaan.
+![Versi](https://img.shields.io/badge/version-stable-blue) ![Pemeliharaan](https://img.shields.io/badge/maintained-yes-green) ![Bahasa](https://img.shields.io/badge/language-bash-orange)
+
+Selamat datang di **Skrip Pterodactyl All-in-One**. Alat otomatisasi terbaik untuk instalasi, manajemen tema, dan utilitas server Pterodactyl Anda. dirancang untuk efisiensi, kecepatan, dan kemudahan penggunaan.
 
 ---
 
@@ -10,48 +12,51 @@ Untuk menghindari error dan memastikan Anda mendapatkan versi terbaru yang palin
 
 Anda tidak perlu pusing mengedit kode manual. Jika ada kendala atau bug, biarkan kami yang memperbaikinya untuk Anda. Cukup jalankan, dan nikmati hasilnya!
 
-​```bash
-bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)
-​```
+```bash
+bash bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)
+```
 
 ## ✨ Fitur Utama
 
 Skrip ini mencakup berbagai macam fitur canggih yang terbagi dalam beberapa kategori:
 
-### 🎨 Manajemen Tema (Themes)
+### 🎨 Manajemen Tema (Tema)
 
-Instalasi tema favorit Anda hanya dengan satu klik. Mendukung fitur **Uninstall** untuk mengembalikan panel ke kondisi original.
+Instalasi tema favorit Anda hanya dengan satu klik. Mendukung fitur **Uninstall** untuk mengembalikan panel ke kondisi asli.
 
-* **Premium Themes:** Stellar, Billing, Enigma, Elysium, Frostcore, Nightcore, Reviactyl.
-* **Simple Themes:** IceMinecraft, Noobe, Nookure.
-* **Blueprint Based:** Nebula, Recolor.
+ * **Tema Premium:** Stellar, Billing, Enigma, Elysium, Frostcore, Nightcore, Reviactyl.
+ * **Tema Sederhana:** IceMinecraft, Noobe, Nookure.
+ * **Berdasarkan Cetak Biru:** Nebula, Pewarnaan Ulang.
 
-### ⚙️ Manajemen Panel & Node
+### ⚙️ Panel Manajemen & Node
 
-* **Auto Node:** Buat Node & Lokasi baru secara otomatis.
-* **Dependencies:** Install Dependensi & Blueprint Framework.
-* **Full Removal:** Uninstall Pterodactyl Panel (Bersih sampai akar).
-* **Security:** Hack Back Panel (Utilitas Keamanan Darurat).
+ * **Auto Node:** Buat Node & Lokasi baru secara otomatis.
+ * **Ketergantungan:** Instal Dependensi & Blueprint Framework.
+ * **Penghapusan Penuh:** Uninstall Pterodactyl Panel (Bersih sampai akar).
+ * **Keamanan:** Hack Back Panel (Utilitas Keamanan Darurat).
 
-### 🔧 Utilitas Server
+### 🔧 Server Utilitas
 
-* Fix & Run Wings (Daemon).
-* Ganti Password VPS dengan mudah.
+ * Fix & Run Wings (Daemon).
+ * Ganti Password VPS dengan mudah.
 
 ## 💻 Kompatibilitas Sistem
 
 Script ini telah diuji dan berjalan optimal pada sistem operasi berikut:
 
-| Operating System | Version | Status |
+| Sistem Operasi | Versi | Status |
 |---|---|---|
-| Ubuntu | 22.04 | ✅ Tested |
-|  | 24.04 | ✅ Tested |
-| Debian | 10 | ✅ Tested |
-|  | 11 | ✅ Tested |
-|  | 12 | ✅ Tested |
+| Ubuntu | 22.04 | ✅ Teruji |
+| | 24.04 | ✅ Teruji |
+| Debian | 10 | ✅ Teruji |
+| | 11 | ✅ Teruji |
+| | 12 | ✅ Teruji |
 
 > Catatan: OS di atas adalah yang sudah saya tes, selebihnya bisa tes sendiri.
 
 > **📞 Bantuan & Dukungan**<br>
-> Punya pertanyaan? Menemukan bug/eror? Jangan ragu untuk menghubungi saya. Gunakan script ini dengan bijak!<br>
-> Telegram: [@Sanzyoffc](https://t.me/Sanzyoffc)
+> Punya pertanyaan? Menemukan bug/kesalahan? Jangan ragu untuk menghubungi saya. Gunakan skrip ini dengan bijak!
+
+- Obrolan Telegram: [HUBUNGI ATMIN](https://t.me/Sanzyoffc)
+
+<p align="center">Dibuat oleh Sanzy Official</p>
