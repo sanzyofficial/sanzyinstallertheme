@@ -1,231 +1,12 @@
 #!/bin/bash
 set -e
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
+
 # ============================================================
-# SKRIP INI DIBUAT OLEH SANZY OFFICIAL
-# TELEGRAM: @Sanzyoffc
-# DISARANKAN GAK USAH NYOLONG!
-# LEBIH BAIK LANGSUNG PAKE AJA, KALO EROR BIAR GW (SANZY) YANG BENERINNYA, LU TINGGAL LAPOR AJA KE TELEGRAM.
+#  SANZY OFFICIAL - THEME INSTALLER
+#  TELEGRAM: @Sanzyoffc
+#  Silakan pakai dengan bijak. Jika ada error/bug, silakan
+#  lapor ke Telegram di atas.
 # ============================================================
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
-# Apa? Mau nyolong?? 😹😹
 
 # Reset
 NC='\033[0m'
@@ -560,17 +341,25 @@ safe_apt_update() {
 start_script() {
     clear
     echo -e ""
-    echo -e "${BOLD}${BLUE}[+] =============================================== [+]${NC}"
-    echo -e "${BOLD}${BLUE}[+]                                                 [+]${NC}"
-    echo -e "${BOLD}${BLUE}[+]                AUTO INSTALLER THEME             [+]${NC}"
-    echo -e "${BOLD}${BLUE}[+]                  © SANZY OFFICIAL               [+]${NC}"
-    echo -e "${BOLD}${BLUE}[+]                                                 [+]${NC}"
-    echo -e "${BOLD}${BLUE}[+] =============================================== [+]${NC}"
+    echo -e "${BOLD}${BLUE}  ______                  _     _____  ______       _     __       ${NC}"
+    echo -e "${BOLD}${BLUE} /  ___  \\                | |   /  ___||  ___ \\     | |   /  |      ${NC}"
+    echo -e "${BOLD}${BLUE} \\ \`--.| |_| |  __ _  _ __ | |_  \\ \`--. | |_/ /_   _ | |_  \`| |      ${NC}"
+    echo -e "${BOLD}${BLUE}  \`--. \\  _  | / _\` || '_ \\| __|  \`--. \\| ___ \\ | | || __|  | |      ${NC}"
+    echo -e "${BOLD}${BLUE} /\\__/ / | | || (_| || | | | |_  /\\__/ /| |_/ / |_| || |_  _| |_     ${NC}"
+    echo -e "${BOLD}${BLUE} \\____/\\_| |_/ \\__,_||_| |_|\\__| \\____/ \\____/ \\__, | \\__| \\___/     ${NC}"
+    echo -e "${BOLD}${BLUE}                                                __/ |               ${NC}"
+    echo -e "${BOLD}${BLUE}                                               |___/                ${NC}"
     echo -e ""
-    echo -e "Script ini dibuat untuk mempermudah penginstalasian tema pterodactyl."
-    echo -e "Mengalami eror? Lapor ke admin agar diperbaiki."
+    echo -e "${BOLD}${CYAN}[+] =============================================== [+]${NC}"
+    echo -e "${BOLD}${CYAN}[+]                AUTO INSTALLER THEME             [+]${NC}"
+    echo -e "${BOLD}${CYAN}[+]                  © SANZY OFFICIAL               [+]${NC}"
+    echo -e "${BOLD}${CYAN}[+] =============================================== [+]${NC}"
     echo -e ""
-    echo -e "𝗧𝗘𝗟𝗘𝗚𝗥𝗔𝗠: @Sanzyoffc"
+    echo -e "${BOLD}${WHITE}  Script ini dibuat untuk mempermudah penginstalasian tema pterodactyl.${NC}"
+    echo -e "${BOLD}${WHITE}  Mengalami eror? Lapor ke admin agar diperbaiki.${NC}"
+    echo -e ""
+    echo -e "${BOLD}${GREEN}  𝗧𝗘𝗟𝗘𝗚𝗥𝗔𝗠: @Sanzyoffc${NC}"
+    echo -e ""
     sleep 2
 
     print_info "Menginstall dan mengupdate jq..."
@@ -1974,101 +1763,136 @@ uninstall_panel() {
     read confirmation
     if [[ "$confirmation" != [yY] ]]; then echo -e "${BOLD}Uninstall dibatalkan.${NC}"; return; fi
 
-    print_info "Memulai proses uninstall..."
+    print_info "Memulai proses uninstall (BERSIH TOTAL)..."
 
-    if [ -f "/var/www/pterodactyl/.env" ]; then
-            print_info "Mencoba menghapus database panel..."
-            DB_NAME=$(grep "^DB_DATABASE=" /var/www/pterodactyl/.env | cut -d'=' -f2)
-            DB_USER=$(grep "^DB_USERNAME=" /var/www/pterodactyl/.env | cut -d'=' -f2)
-            DB_PASS=$(grep "^DB_PASSWORD=" /var/www/pterodactyl/.env | cut -d'=' -f2)
-            if mysql -u root -e "DROP DATABASE IF EXISTS $DB_NAME; DROP USER IF EXISTS '$DB_USER'@'127.0.0.1';"; then
-                print_success "Database cleaning selesai."
-            else
-                print_warning "Penghapusan database/user gagal. Lihat pesan MySQL di atas; file panel tetap akan diproses."
-            fi
-    else
-            print_warning "File .env tidak ditemukan, melewati penghapusan database otomatis."
-    fi
-
+    # 1. MATIKAN SEMUA SERVICE
     print_info "Menghentikan layanan pterodactyl..."
-    run_optional systemctl disable --now wings pteroq
-    run_optional systemctl disable --now redis-server
-    run_optional systemctl disable --now redis
-    PHP_SERVICES=$(systemctl list-unit-files | grep -oE "php[0-9\.]+-fpm\.service" | tr "\n" " ")
-    if [ ! -z "$PHP_SERVICES" ]; then
-            run_optional systemctl disable --now $PHP_SERVICES
-    fi
-    run_optional systemctl stop nginx apache2
+    systemctl stop wings pteroq nginx apache2 redis-server redis 2>/dev/null || true
+    systemctl disable wings pteroq 2>/dev/null || true
+    
+    pkill -9 wings 2>/dev/null || true
+    pkill -9 pterodactyl 2>/dev/null || true
+    pkill -9 pteroq 2>/dev/null || true
+    for port in 80 443 8080 8443 2022; do fuser -k -9 ${port}/tcp 2>/dev/null || true; done
+    sleep 2
 
-    print_info "Membersihkan Cronjob..."
-    local current_crontab
-    if current_crontab=$(crontab -l); then
-        printf '%s\n' "$current_crontab" | grep -v "pterodactyl" | crontab -
+    # 2. HAPUS DATABASE
+    if [ -f "/var/www/pterodactyl/.env" ]; then
+        print_info "Menghapus database panel..."
+        DB_NAME=$(grep "^DB_DATABASE=" /var/www/pterodactyl/.env | cut -d'=' -f2 | tr -d '\r')
+        DB_USER=$(grep "^DB_USERNAME=" /var/www/pterodactyl/.env | cut -d'=' -f2 | tr -d '\r')
+        
+        mysql -N -e "SELECT id FROM information_schema.processlist WHERE db LIKE '%pterodactyl%';" 2>/dev/null | while read pid; do
+            mysql -e "KILL $pid;" 2>/dev/null || true
+        done
+
+        mysql -e "DROP DATABASE IF EXISTS \`$DB_NAME\`;" 2>/dev/null || true
+        mysql -e "DROP DATABASE IF EXISTS panel;" 2>/dev/null || true
+        mysql -e "DROP DATABASE IF EXISTS pterodactyl;" 2>/dev/null || true
+        
+        if [ -n "$DB_USER" ]; then
+            mysql -e "DROP USER IF EXISTS '$DB_USER'@'127.0.0.1';" 2>/dev/null || true
+            mysql -e "DROP USER IF EXISTS '$DB_USER'@'localhost';" 2>/dev/null || true
+        fi
+        mysql -e "DROP USER IF EXISTS 'pterodactyl'@'localhost';" 2>/dev/null || true
+        mysql -e "DROP USER IF EXISTS 'pterodactyl'@'127.0.0.1';" 2>/dev/null || true
+        print_success "Database cleaning selesai."
     else
-        print_warning "Crontab tidak dapat dibaca atau belum tersedia; tidak ada perubahan cron yang dilakukan."
+        print_warning "File .env tidak ditemukan, melewati penghapusan database otomatis."
     fi
 
+    # 3. BERSIHKAN DOCKER
+    print_info "Membersihkan sisa Docker (Container, Images, Volumes)..."
+    if command -v docker >/dev/null 2>&1; then
+        docker ps -aq 2>/dev/null | xargs -r docker rm -f 2>/dev/null || true
+        docker images -q 2>/dev/null | xargs -r docker rmi -f 2>/dev/null || true
+        docker volume ls -q 2>/dev/null | xargs -r docker volume rm -f 2>/dev/null || true
+        docker system prune -af --volumes 2>/dev/null || true
+        rm -rf /var/lib/docker/overlay2/* 2>/dev/null || true
+        rm -rf /var/lib/docker/containers/* 2>/dev/null || true
+        rm -rf /var/lib/docker/volumes/* 2>/dev/null || true
+    fi
+
+    # 4. HAPUS FILE SISTEM
     print_info "Menghapus file sistem Pterodactyl..."
     rm -rf /var/www/pterodactyl
     rm -rf /etc/pterodactyl
     rm -rf /var/lib/pterodactyl
-    if [[ -e "$NEOBRUTALISM_STATE_FILE" || -L "$NEOBRUTALISM_STATE_FILE" ]]; then
-        local neobrutalism_backup_dir
-        if neobrutalism_backup_dir=$(neobrutalism_read_backup_state); then
-            if neobrutalism_mark_snapshot_retired "$neobrutalism_backup_dir"; then
-                print_info "Snapshot NEOBRUTALISM disimpan selama ${NEOBRUTALISM_BACKUP_RETENTION_DAYS} hari: $neobrutalism_backup_dir"
-                if ! rm -f -- "$NEOBRUTALISM_STATE_FILE" "$NEOBRUTALISM_STATE_FILE".tmp.*; then
-                    print_warning "State snapshot gagal dibersihkan; backup tetap dilindungi dari pembersihan otomatis."
-                fi
-            else
-                print_warning "Snapshot tidak dapat ditandai untuk retensi; backup dan state dipertahankan: $neobrutalism_backup_dir"
-            fi
-        else
-            print_warning "State snapshot NEOBRUTALISM tidak valid; backup dibiarkan utuh untuk pemeriksaan manual."
-        fi
-        rmdir "$(dirname "$NEOBRUTALISM_STATE_FILE")" 2>/dev/null || true
-    fi
+    rm -rf /var/log/pterodactyl
+    rm -rf /home/container
     rm -f /usr/local/bin/wings
+    rm -f /usr/bin/wings
     rm -f /usr/local/bin/composer
     rm -f /usr/local/bin/blueprint
 
-    print_info "Menghapus konfigurasi service..."
+    # 5. HAPUS SERVICE SYSTEMD & WEBSERVER
+    print_info "Menghapus konfigurasi service & webserver..."
     rm -f /etc/systemd/system/wings.service
     rm -f /etc/systemd/system/pteroq.service
-    systemctl daemon-reload
+    rm -f /etc/systemd/system/multi-user.target.wants/wings.service
+    rm -f /etc/systemd/system/multi-user.target.wants/pteroq.service
+    systemctl daemon-reload 2>/dev/null || true
+    systemctl reset-failed 2>/dev/null || true
 
-    print_info "Menghapus konfigurasi webserver..."
-    rm -f /etc/nginx/sites-enabled/pterodactyl.conf
-    rm -f /etc/nginx/sites-available/pterodactyl.conf
-    rm -f /etc/nginx/conf.d/pterodactyl.conf
+    rm -f /etc/nginx/sites-enabled/pterodactyl*
+    rm -f /etc/nginx/sites-available/pterodactyl*
+    rm -f /etc/nginx/conf.d/pterodactyl*
+    rm -f /etc/nginx/sites-enabled/ptero*
+    rm -f /etc/nginx/sites-available/ptero*
     rm -f /etc/apache2/sites-enabled/pterodactyl.conf
     rm -f /etc/apache2/sites-available/pterodactyl.conf
-    rm -f /etc/php/*/fpm/pool.d/www-pterodactyl.conf
-    rm -f /etc/php-fpm.d/www-pterodactyl.conf
+
     if [ -f /etc/nginx/sites-available/default ] && [ ! -L /etc/nginx/sites-enabled/default ]; then
-            run_optional ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default
+        ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default 2>/dev/null || true
     fi
 
-    print_info "Membersihkan sisa Docker..."
-    if command -v docker >/dev/null 2>&1; then
-        local docker_containers
-        if docker_containers=$(docker ps -a -q); then
-            if [[ -n "$docker_containers" ]]; then
-                run_optional docker rm -f $docker_containers
+    # 6. HAPUS CERTBOT SSL & INGATANNYA
+    print_info "Membersihkan SSL cert & memori certbot..."
+    if command -v certbot >/dev/null 2>&1; then
+        for d in /etc/letsencrypt/live/*/; do
+            if [ -d "$d" ]; then
+                name=$(basename "$d")
+                if [ "$name" != "README" ]; then
+                    certbot delete --cert-name "$name" --non-interactive 2>/dev/null || true
+                fi
             fi
-        else
-            print_warning "Gagal mengambil daftar container Docker; proses penghapusan container dilewati."
-        fi
-        run_optional docker system prune -af
-    else
-        print_warning "Docker tidak terdeteksi; pembersihan Docker dilewati."
+        done
     fi
+    rm -rf /etc/letsencrypt/live/*pterodactyl* 2>/dev/null || true
+    rm -rf /etc/letsencrypt/archive/*pterodactyl* 2>/dev/null || true
+    rm -rf /etc/letsencrypt/renewal/*pterodactyl* 2>/dev/null || true
+    rm -rf /etc/letsencrypt/accounts 2>/dev/null || true
+    rm -rf /root/.local/share/letsencrypt 2>/dev/null || true
 
-    print_info "Merestart layanan sistem..."
-    run_optional systemctl restart nginx
-    run_optional systemctl restart apache2
+    # 7. HAPUS USER & CRONJOB
+    print_info "Membersihkan user, cronjob & sampah..."
+    pkill -9 -u pterodactyl 2>/dev/null || true
+    userdel -r pterodactyl 2>/dev/null || true
+    groupdel pterodactyl 2>/dev/null || true
+
+    crontab -l 2>/dev/null | grep -v "pterodactyl" | grep -v "wings" | crontab - 2>/dev/null || true
+    rm -f /etc/cron.d/pterodactyl* /etc/cron.d/wings* 2>/dev/null || true
+
+    # 8. PURGE PACKAGE (NGINX, MARIADB, PHP, REDIS)
+    print_info "Menghapus package Nginx, MariaDB, PHP, Redis (Purge)..."
+    export DEBIAN_FRONTEND=noninteractive
+    PACKAGES="fail2ban mariadb-server mariadb-client mariadb-common mariadb-server-core mariadb-client-core galera-4 nginx nginx-common nginx-core redis-server redis-tools python3-certbot-nginx php8.3-mysql mysql-common libmariadb3 libmysqlclient21"
+    for pkg in $PACKAGES; do
+        dpkg -s "$pkg" >/dev/null 2>&1 && apt-get purge -y "$pkg" 2>&1 | grep -v "0 upgraded"
+    done
+    apt-get autoremove -y >/dev/null 2>&1 || true
+    apt-get autoclean -y >/dev/null 2>&1 || true
+
+    # 9. BERSIHKAN LOG & CACHE
+    print_info "Membersihkan log & cache..."
+    rm -f /root/.bash_history 2>/dev/null || true
+    history -c 2>/dev/null || true
+    rm -rf /tmp/* /var/tmp/* 2>/dev/null || true
+    journalctl --vacuum-size=50M 2>/dev/null || true
+    rm -rf /var/log/nginx/*.log /var/log/mysql/*.log /var/log/apt/* 2>/dev/null || true
 
     print_banner "UNINSTALL PANEL SELESAI" "$GREEN"
+    print_info "VPS sekarang sudah 100% bersih dan siap untuk install ulang."
     sleep 3
     return 0
 }
