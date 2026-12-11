@@ -14,7 +14,7 @@ Anda tidak perlu pusing mengedit kode manual. Jika ada kendala atau bug, biarkan
 
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/sanzyofficial/sanzyinstallertheme/refs/heads/main/install.sh)```
 
 ## ✨ Fitur Utama
 
